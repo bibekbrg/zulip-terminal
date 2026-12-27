@@ -641,12 +641,79 @@ class TestMessageBox:
             ),
             # FIXME Strikethrough
             case("<del>text</del>", ["", "text"], id="strikethrough_del"),
-            # FIXME inline image?
             case(
                 '<div class="message_inline_image">'
-                '<a href="x"><img src="x"></a></div>',
-                [],
-                id="inline_image",
+                '<a href="/user_uploads/2/ab/img.png" title="img.png">'
+                '<img src="/user_uploads/thumbnail/2/ab/img.png/840x560.webp">'
+                "</a></div>",
+                [("msg_link", "img.png"), " ", ("msg_link_index", "[1]")],
+                id="inline_image_only",
+            ),
+            case(
+                '<p><a href="/user_uploads/2/ab/img.png">img.png</a></p>'
+                '<div class="message_inline_image">'
+                '<a href="/user_uploads/2/ab/img.png" title="img.png">'
+                '<img src="/user_uploads/thumbnail/2/ab/img.png/840x560.webp">'
+                "</a></div>",
+                ["", ("msg_link", "img.png"), " ", ("msg_link_index", "[1]")],
+                id="inline_image_with_link",
+            ),
+            case(
+                '<div class="message_inline_image message_inline_video">'
+                '<a href="/user_uploads/2/ab/clip.mp4">'
+                '<video preload="metadata" src="/user_uploads/2/ab/clip.mp4">'
+                "</video></a></div>",
+                [("msg_link", "clip.mp4"), " ", ("msg_link_index", "[1]")],
+                id="inline_video_only",
+            ),
+            case(
+                '<div class="message_inline_image">'
+                '<a href="/user_uploads/2/ab/one.png"><img src="x"></a></div>'
+                '<div class="message_inline_image">'
+                '<a href="/user_uploads/2/ab/two.png"><img src="x"></a></div>',
+                [
+                    ("msg_link", "one.png"),
+                    " ",
+                    ("msg_link_index", "[1]"),
+                    "\n",
+                    ("msg_link", "two.png"),
+                    " ",
+                    ("msg_link_index", "[2]"),
+                ],
+                id="inline_images_only",
+            ),
+            case(
+                '<p><a href="/user_uploads/2/ab/one.png">one.png</a> '
+                '<a href="/user_uploads/2/ab/two.png">two.png</a></p>'
+                '<div class="message_inline_image">'
+                '<a href="/user_uploads/2/ab/one.png"><img src="x"></a></div>'
+                '<div class="message_inline_image">'
+                '<a href="/user_uploads/2/ab/two.png"><img src="x"></a></div>',
+                [
+                    "",
+                    ("msg_link", "one.png"),
+                    " ",
+                    ("msg_link_index", "[1]"),
+                    " ",
+                    ("msg_link", "two.png"),
+                    " ",
+                    ("msg_link_index", "[2]"),
+                ],
+                id="inline_images_with_links",
+            ),
+            case(
+                '<div class="message_inline_image">'
+                '<a href="/user_uploads/2/ab/img.png"><img src="x"></a></div>'
+                "<p>text</p>",
+                [
+                    ("msg_link", "img.png"),
+                    " ",
+                    ("msg_link_index", "[1]"),
+                    "\n",
+                    "",
+                    "text",
+                ],
+                id="inline_image_before_text",
             ),
             # FIXME inline ref?
             case('<div class="message_inline_ref">blah</div>', [], id="inline_ref"),

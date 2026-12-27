@@ -391,7 +391,6 @@ class MessageBox(urwid.Pile):
             "message_embed": "EMBEDDED CONTENT",
             "inline-preview-twitter": "TWITTER PREVIEW",
             "message_inline_ref": "",  # Duplicate of other content
-            "message_inline_image": "",  # Duplicate of other content
         }
         unrendered_template = "[{} NOT RENDERED]"
         for element in soup:
@@ -409,6 +408,25 @@ class MessageBox(urwid.Pile):
                     metadata["bq_len"] -= 1
                     continue
                 markup.append(element)
+            elif tag == "div" and "message_inline_image" in tag_classes:
+                # INLINE IMAGE
+                # The image link is usually also elsewhere in the message, so
+                # only show it here if it would not be shown at all otherwise.
+                image_link = element.find("a", href=True)
+                if image_link is not None:
+                    link = image_link["href"].rstrip("/")
+                    if not urlparse(link).scheme:
+                        link = urljoin(metadata["server_url"], link)
+                    if link not in metadata["message_links"]:
+                        # Use a plain link, so the thumbnail is not used as text.
+                        plain_link = BeautifulSoup("", "lxml").new_tag(
+                            "a", href=image_link["href"]
+                        )
+                        plain_link.string = image_link.get("title", "")
+                        markup.extend(cls.soup2markup([plain_link], metadata)[0][1:])
+                        # The server may not put a newline after this div.
+                        if isinstance(element.next_sibling, Tag):
+                            markup.append("\n")
             elif tag == "div" and (set(tag_classes) & set(unrendered_div_classes)):
                 # UNRENDERED DIV CLASSES
                 # NOTE: Though `matches` is generalized for multiple

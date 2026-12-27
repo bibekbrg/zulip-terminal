@@ -347,8 +347,10 @@
     ]
   },
   "only_inline_image": {
-    "text": "",
-    "links": []
+    "text": "logo4w.png [1]",
+    "links": [
+      "https://www.google.com/images/srpr/logo4w.png"
+    ]
   },
   "only_named_inline_image": {
     "text": "Google link [1]\n",
@@ -363,8 +365,10 @@
     ]
   },
   "only_inline_video": {
-    "text": "",
-    "links": []
+    "text": "file_example_MP4_480_1_5MG.mp4 [1]",
+    "links": [
+      "https://file-examples-com.github.io/uploads/2017/04/file_example_MP4_480_1_5MG.mp4"
+    ]
   },
   "only_named_inline_video": {
     "text": "Google link [1]\n",
