@@ -1,0 +1,942 @@
+{
+  "empty": {
+    "text": "",
+    "links": []
+  },
+  "codeblock_hilite_python": {
+    "text": "Hamlet said:\ndef speak(self):\n    x = 1\n",
+    "links": []
+  },
+  "codeblock_hilite_invented_language": {
+    "text": "def speak(self):\n    x = 1\n",
+    "links": []
+  },
+  "codeblock_canonicalize_lang_alias": {
+    "text": "def speak(self):\n    x = 1\n",
+    "links": []
+  },
+  "ampampamp": {
+    "text": "& & &amp;\n& &amp; &amp;amp;\n\n& &amp; &amp;amp;\n",
+    "links": []
+  },
+  "basic_paragraph": {
+    "text": "test_input",
+    "links": []
+  },
+  "codeblock_multiline": {
+    "text": "Hamlet once said\ndef func():\n    x = 1\n\n    y = 2\n\n    z = 3\n\nAnd all was good.",
+    "links": []
+  },
+  "normal_text_test": {
+    "text": "it's lunch time",
+    "links": []
+  },
+  "codeblock_trailing_whitespace": {
+    "text": "Hamlet once said\ndef func():\n    x = 1\n\n    y = 2\n\n    z = 3\n\nAnd all was good.",
+    "links": []
+  },
+  "indented_codeblock": {
+    "text": "print(hello_world)\n",
+    "links": []
+  },
+  "tab_indented_codeblock_after_paragraph": {
+    "text": "Here is some code:\ndef f():\n    return 1\n",
+    "links": []
+  },
+  "list_inside_codeblock": {
+    "text": "- list item\n",
+    "links": []
+  },
+  "list_after_line_inside_codeblock": {
+    "text": "code\n- list item\n",
+    "links": []
+  },
+  "inline_code_spaces": {
+    "text": " outer      space    ",
+    "links": []
+  },
+  "inline_code_html_entities": {
+    "text": "<&nbsp;>",
+    "links": []
+  },
+  "codeblock_backticks": {
+    "text": "fenced code\n\ninline code",
+    "links": []
+  },
+  "hanging_multi_codeblock": {
+    "text": "Hamlet said:\ndef speak(self):\n    x = 1\n# Comment to make this code block longer to test Trac #1162\n\nThen he mentioned y = 4 + x**2 and\ndef foobar(self):\n    return self.baz()\n",
+    "links": []
+  },
+  "fenced_normal_quote": {
+    "text": "Hamlet said:\n\nTo be or not to be.\nThat is the question\n",
+    "links": []
+  },
+  "fenced_nested_quote": {
+    "text": "Hamlet said:\n\nPolonius said:\n\nThis above all: to thine ownself be true,\nAnd it must follow, as the night the day,\nThou canst not then be false to any man.\n\nWhat good advice!\n",
+    "links": []
+  },
+  "fenced_complexly_nested_quote": {
+    "text": "I heard about this second hand...\n\nHe said:\n\nThe customer is complaining.\nThey looked at this code:\ndef hello(): print 'hello\n\nThey would prefer:\n\ndef hello()\n  puts 'hello'\nend\n\nPlease advise.\nShe said:\n~~~ quote\nJust send them this:\n```\necho \"hello\n\"\n```\n",
+    "links": []
+  },
+  "fenced_quotes_inside_mathblock": {
+    "text": "````js\nvar x;\n````",
+    "links": []
+  },
+  "empty_single_blockquote": {
+    "text": ">",
+    "links": []
+  },
+  "empty_multiple_blockquote": {
+    "text": "\n\n\n\n>\n\n\n\n",
+    "links": []
+  },
+  "non_empty_blockquote": {
+    "text": "\ntext\n",
+    "links": []
+  },
+  "multiple_blockquote_with_angular_bracket": {
+    "text": "\nHello World!\n\n\nHello Universe!\n",
+    "links": []
+  },
+  "multiple_blockquote_with_backticks_and_angular_bracket": {
+    "text": "\nText in\nmultiple lines.\n\n\nText in a single line.\n",
+    "links": []
+  },
+  "multiple_blockquote_with_quote_message": {
+    "text": "Hamlet said:\n\nCan we talk ?\n\n\nYes !!\n\nWelcome to Open Source.",
+    "links": []
+  },
+  "fenced_quote_with_hashtag": {
+    "text": "\nline 1\n#line 2\n",
+    "links": []
+  },
+  "fenced_quote_and_list": {
+    "text": "Before:\n  • One.\n  • Two.\n\nLists should work after a quote\n\nAfter:\n  • One.\n  • Two.",
+    "links": []
+  },
+  "dangerous_block_having_x": {
+    "text": "xxxxxx xxxxx xxxxxxxx xxxx. x xxxx xxxxxxxxxx:\n\"xxxx xxxx\\xxxxx\\xxxxxx\"\nxxx xxxx xxxxx:xx.xxxxxxx(x'^xxxx$', xx.xxxxxxxxx)\nxxxxxxx'x xxxx xxxxxxxxxx 'xxxx', xxxxx xxxxxxxxx xxxxx ^ xxx $ xxxxxx xxxxx xxxxxxxxxxxx xxx xxxx xx x xxxx xx xxxx xx xxx xxxxx xxxxxx?",
+    "links": []
+  },
+  "dangerous_block_having_backticks": {
+    "text": " one \n two \nx = 1\n",
+    "links": []
+  },
+  "four_space_code_block": {
+    "text": "def foo(): pass\n",
+    "links": []
+  },
+  "two_space_not_code_block": {
+    "text": "notcode",
+    "links": []
+  },
+  "hashheading_enabled": {
+    "text": "Hello world",
+    "links": []
+  },
+  "hashheading_needs_spaces": {
+    "text": "#Hello world",
+    "links": []
+  },
+  "hashheading_multiple_spaces": {
+    "text": "Hello world",
+    "links": []
+  },
+  "hashheading_6_levels": {
+    "text": "Hello world",
+    "links": []
+  },
+  "hashheading_7_levels": {
+    "text": "####### Hello world",
+    "links": []
+  },
+  "reference_links_disabled": {
+    "text": "Hello [world]\n[world]: https://google.com [1]",
+    "links": [
+      "https://google.com"
+    ]
+  },
+  "reference_links_disabled_2": {
+    "text": "Hello [world][ref-name]\n[ref-name]: https://google.com [1]",
+    "links": [
+      "https://google.com"
+    ]
+  },
+  "ulist_standard_1": {
+    "text": "Some text with a list:\n  • One item\n  • Two items\n  • Three items",
+    "links": []
+  },
+  "ulist_standard_2": {
+    "text": "Some text with a list:\n  • One item\n  • Two items\n  • Three items",
+    "links": []
+  },
+  "ulist_standard_3": {
+    "text": "Some text with a list:\n  • One item\n  • Two items\n  • Three items",
+    "links": []
+  },
+  "list_complexly_nested": {
+    "text": "This is a heavily nested OL\n  1. level-1\n    2. level-2\n      3. level-3\n      4. level-3a\n    3. level-2a\n  2. level-1a",
+    "links": []
+  },
+  "list_codeblock_interference": {
+    "text": "para:\n1. list-1\n2. list-2\n  1. list-2a\n3. list-3\n",
+    "links": []
+  },
+  "ulist_mixed_bullets": {
+    "text": "Combine four lists:\n  • One\n  • Two\n  • Three\n  • Four\n  • Five",
+    "links": []
+  },
+  "ulist_hanging": {
+    "text": "Some text with a hanging list:\n  • One item\n  • Two items\n  • Three items",
+    "links": []
+  },
+  "ulist_codeblock_interference": {
+    "text": "  • One \n    ∘ TwoTwo continued\nThis shouldn't be a code block",
+    "links": []
+  },
+  "ulist_hanging_mixed": {
+    "text": "Plain list\n  • Alpha\n  • Beta\nThen hang it off:\n  • Ypsilon\n  • Zeta",
+    "links": []
+  },
+  "ulist_hanging_multi": {
+    "text": "Plain list\n  • Alpha\n  • Beta\nAnd again:\n  • A\n  • B\n  • C\nOnce more for feeling:\n  • Q\n  • E\n  • D",
+    "links": []
+  },
+  "ulist_hanging_quoted": {
+    "text": "\nSome text with a hanging list inside quote:\n  • one\n  • two\n  • three\n",
+    "links": []
+  },
+  "ulist_nested_ulist_two_space_indent": {
+    "text": "Nested list\n  • I am outer list\n    ∘ I am inner nested list first item\n    ∘ I am inner nested list second item",
+    "links": []
+  },
+  "ulist_list_two_space_indent": {
+    "text": "  • I am outer list\n  I am something inside",
+    "links": []
+  },
+  "ulist_codeblock": {
+    "text": "int x = 3\n* 4;\n",
+    "links": []
+  },
+  "malformed_fence": {
+    "text": "~~~~~~~~xxxxxxxxx:  xxxxxxxxxxxx xxxxx x xxxxxxxx~~~~~~",
+    "links": []
+  },
+  "strikthrough_basic": {
+    "text": "I like software hardware",
+    "links": []
+  },
+  "strikthrough_multiword_with_no_space_in_between": {
+    "text": "I like software love hardware",
+    "links": []
+  },
+  "strikthrough_multiword_with_space_in_between": {
+    "text": "I  like software  love hardware",
+    "links": []
+  },
+  "strikthrough_link": {
+    "text": "test http://xx.xx [1] link",
+    "links": [
+      "http://xx.xx"
+    ]
+  },
+  "underscore_disabled": {
+    "text": "_foo_",
+    "links": []
+  },
+  "emphasis_text": {
+    "text": "foo",
+    "links": []
+  },
+  "emphasis_code": {
+    "text": "const char *x = (char *)y",
+    "links": []
+  },
+  "emphasis_with_space": {
+    "text": "A foo bar is a baz quux",
+    "links": []
+  },
+  "emphasis_with_html": {
+    "text": "<h1>Hello world</h1>",
+    "links": []
+  },
+  "underscore_strong_disabled": {
+    "text": "__foo__",
+    "links": []
+  },
+  "star_strong": {
+    "text": "foo",
+    "links": []
+  },
+  "star_emoji": {
+    "text": ":smile:",
+    "links": []
+  },
+  "star_strong_em": {
+    "text": "foo",
+    "links": []
+  },
+  "strong_with_html": {
+    "text": "<h1>Hello world</h1>",
+    "links": []
+  },
+  "numbered_list": {
+    "text": "  1. A\n  2. B\n    3. C",
+    "links": []
+  },
+  "auto_renumbered_list_trick": {
+    "text": "  1. A\n  2. B\n    1. C\n  3. D",
+    "links": []
+  },
+  "auto_renumbered_list_from": {
+    "text": "  3. A\n  4. B\n  5. C\n  6. D",
+    "links": []
+  },
+  "two_auto_renumbered_lists": {
+    "text": "  1. A\n  2. B\n    2. C\n  3. D",
+    "links": []
+  },
+  "numbered_list_double_digit": {
+    "text": "  8. eight\n  9. nine\n  10. ten",
+    "links": []
+  },
+  "numbered_list_double_digit_after_unordered_list": {
+    "text": "  8. eight\n  9. nine\n    ∘ sub item\n  10. ten",
+    "links": []
+  },
+  "numbered_list_nine_digit_cap": {
+    "text": "  999999999. nine nines\n  1000000000. ten digits",
+    "links": []
+  },
+  "linkify_interference": {
+    "text": "link: xx, x xxxxx xx xxxx xx\nxxxxx #xx [1]:xxxxxxx\nxxxxxxx xxxxx xxxx xxxxx:\nxxxxxx: xxxxxxx\nxxxxxx: xxxxx\nxxxxxx: xxxxx xxxxx",
+    "links": [
+      "http://xxxxxxxxx:xxxx/xxx/xxxxxx%78xxxx/xx"
+    ]
+  },
+  "inline_image": {
+    "text": "Google logo today: logo4w.png [1]\nKinda boring\n",
+    "links": [
+      "https://www.google.com/images/srpr/logo4w.png"
+    ]
+  },
+  "blockquote_inline_image": {
+    "text": "\nGoogle logo today:\nlogo4w.png [1]\nKinda boring\n",
+    "links": [
+      "https://www.google.com/images/srpr/logo4w.png"
+    ]
+  },
+  "two_inline_images": {
+    "text": "Google logo today: logo4w.png [1]\nKinda boring\nZulip logo: zulip-icon-128x128.png [2]\n",
+    "links": [
+      "https://www.google.com/images/srpr/logo4w.png",
+      "https://zulip.com/static/images/logo/zulip-icon-128x128.png"
+    ]
+  },
+  "deduplicate_inline_previews": {
+    "text": "Google logo today: logo4w.png [1]\nKinda boringGoogle logo today: logo4w.png [1]\nKinda boring\n",
+    "links": [
+      "https://www.google.com/images/srpr/logo4w.png"
+    ]
+  },
+  "bulleted_list_inlining": {
+    "text": "  • Google?\n  • Google. logo4w.png [1]\n  • Google!",
+    "links": [
+      "https://www.google.com/images/srpr/logo4w.png"
+    ]
+  },
+  "only_inline_image": {
+    "text": "",
+    "links": []
+  },
+  "only_named_inline_image": {
+    "text": "Google link [1]\n",
+    "links": [
+      "https://www.google.com/images/srpr/logo4w.png"
+    ]
+  },
+  "only_non_image_link": {
+    "text": "https://github.com [1]",
+    "links": [
+      "https://github.com"
+    ]
+  },
+  "only_inline_video": {
+    "text": "",
+    "links": []
+  },
+  "only_named_inline_video": {
+    "text": "Google link [1]\n",
+    "links": [
+      "https://file-examples-com.github.io/uploads/2017/04/file_example_MP4_480_1_5MG.mp4"
+    ]
+  },
+  "only_inline_audio_camo": {
+    "text": "",
+    "links": []
+  },
+  "link_with_text": {
+    "text": "hello [1]",
+    "links": [
+      "https://github.com"
+    ]
+  },
+  "link_without_text": {
+    "text": "https://github.com [1]",
+    "links": [
+      "https://github.com"
+    ]
+  },
+  "link_with_empty_text": {
+    "text": "https://github.com [1]",
+    "links": [
+      "https://github.com"
+    ]
+  },
+  "link_with_space_in_url": {
+    "text": "foo [1]",
+    "links": [
+      "http://example.com/a%20b"
+    ]
+  },
+  "link_with_space_in_url_and_empty_text": {
+    "text": "example.com [1]",
+    "links": [
+      "http://example.com/a%20b"
+    ]
+  },
+  "link_with_parentheses_in_url": {
+    "text": "this issue [1]",
+    "links": [
+      "https://github.com/zulip/zulip/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22area%3A%20markdown%20(embeds%2Fpreviews)%22"
+    ]
+  },
+  "link_with_nested_parentheses_in_url": {
+    "text": "foo [1]",
+    "links": [
+      "http://example.com/a(b(c)d)e"
+    ]
+  },
+  "link_with_parentheses_in_url_and_title": {
+    "text": "foo [1]",
+    "links": [
+      "http://example.com/a(b)"
+    ]
+  },
+  "link_with_unbalanced_parenthesis_in_title": {
+    "text": "foo [1]",
+    "links": [
+      "http://example.com/a"
+    ]
+  },
+  "link_with_parenthesis_in_url_before_title": {
+    "text": "foo [1] c)",
+    "links": [
+      "http://example.com/a(b"
+    ]
+  },
+  "link_with_parenthesis_in_title": {
+    "text": "foo [1]",
+    "links": [
+      "http://example.com/a"
+    ]
+  },
+  "link_with_escaped_parenthesis_in_url": {
+    "text": "foo [1]b)",
+    "links": [
+      "http://example.com/a\\"
+    ]
+  },
+  "image_with_parentheses_in_url": {
+    "text": "![foo](example.com [1] \"my title\")",
+    "links": [
+      "http://example.com/a(b)c"
+    ]
+  },
+  "link_with_unbalanced_parenthesis_in_url": {
+    "text": "[foo](example.com [1]",
+    "links": [
+      "http://example.com/a(b)"
+    ]
+  },
+  "link_with_quote_and_parentheses_in_url": {
+    "text": "film [1])",
+    "links": [
+      "https://en.wikipedia.org/wiki/Ocean's_Eleven_(2001_film"
+    ]
+  },
+  "link_with_parentheses_in_url_and_single_quoted_title": {
+    "text": "foo [1]",
+    "links": [
+      "http://example.com/a(b)c"
+    ]
+  },
+  "link_with_parentheses_and_space_in_url": {
+    "text": "foo [1]",
+    "links": [
+      "http://example.com/a(b%20c)d"
+    ]
+  },
+  "link_with_space_in_url_and_title": {
+    "text": "foo [1]",
+    "links": [
+      "http://example.com/a%20b"
+    ]
+  },
+  "link_with_quotes_in_url": {
+    "text": "foo [1]",
+    "links": [
+      "http://example.com/a%20\"b\"%20c"
+    ]
+  },
+  "link_with_parentheses_in_angle_bracket_url": {
+    "text": "foo [1]",
+    "links": [
+      "http://example.com/a(b)c"
+    ]
+  },
+  "link_with_parentheses_and_space_in_angle_bracket_url_and_title": {
+    "text": "foo [1]",
+    "links": [
+      "http://example.com/a(b%20c)d"
+    ]
+  },
+  "link_with_unbalanced_parenthesis_in_angle_bracket_url": {
+    "text": "foo [1]",
+    "links": [
+      "http://example.com/a(b"
+    ]
+  },
+  "fragment_link": {
+    "text": "foo [1]",
+    "links": [
+      "https://chat.zulip.zulip#narrow/channel/1-Denmark"
+    ]
+  },
+  "not_fragment_link": {
+    "text": "foo [1]",
+    "links": [
+      "http://zulip.testserver/https://example.com"
+    ]
+  },
+  "nl2br": {
+    "text": "test\nbar",
+    "links": []
+  },
+  "nl2br_trailing_space": {
+    "text": "test  ",
+    "links": []
+  },
+  "tables": {
+    "text": "This is a table:\n┌──────────────┬───────────────┐\n│ First header │ Second header │\n├──────────────┼───────────────┤\n│ Content cell │ Content cell  │\n│ Content cell │ Content cell  │\n└──────────────┴───────────────┘",
+    "links": []
+  },
+  "multiline_strong": {
+    "text": "You can check out **any time you'd like\nBut you can never leave**",
+    "links": []
+  },
+  "many_emoji": {
+    "text": "test :smile: again :poop:\n:) foo:)bar x::y::z :wasted waste: :fakeemojithisshouldnotrender:",
+    "links": []
+  },
+  "translate_emoticons_not_enabled": {
+    "text": ":)",
+    "links": []
+  },
+  "translate_emoticons_enabled": {
+    "text": ":slight_smile:",
+    "links": []
+  },
+  "translate_emoticons": {
+    "text": ":slight_smile: foo :frown: bar :heart: with space : ) real emoji :smile:",
+    "links": []
+  },
+  "translate_emoticons_whitespace": {
+    "text": "a:) ;)b",
+    "links": []
+  },
+  "translate_emoticons_newline": {
+    "text": ":slight_smile: test\n:slight_smile: test",
+    "links": []
+  },
+  "translate_emoticons_in_code": {
+    "text": ":)",
+    "links": []
+  },
+  "translate_emoticons_at_sentence_end": {
+    "text": "Translate this :slight_smile:.",
+    "links": []
+  },
+  "translate_emoticons_between_symbols": {
+    "text": "Translate this !:slight_smile:?",
+    "links": []
+  },
+  "random_emoji_1": {
+    "text": ":airplane:",
+    "links": []
+  },
+  "zulip_emoji": {
+    "text": ":zulip:",
+    "links": []
+  },
+  "random_emoji_2": {
+    "text": ":poop:",
+    "links": []
+  },
+  "emoji_sequence_one": {
+    "text": ":woman_shrugging:",
+    "links": []
+  },
+  "emoji_sequence_two": {
+    "text": ":eye_in_speech_bubble: :hash:",
+    "links": []
+  },
+  "emoji_sequence_three": {
+    "text": "phoenix bird from 15.1: :phoenix:",
+    "links": []
+  },
+  "emoji_sequence_four": {
+    "text": "lime from 15.1: :lime:",
+    "links": []
+  },
+  "unrecognized_emoji_sequence_three": {
+    "text": "normal lemon :lemon:, purple lemon? 🍋‍🟪",
+    "links": []
+  },
+  "unrecognized_emoji_sequence_four": {
+    "text": "medium-skinned person riding scooter back and forth: 🧑🏽‍🛴‍↩️",
+    "links": []
+  },
+  "unrecognized_emoji_sequence_skin_tone": {
+    "text": "man in manual wheelchair: dark skin tone 👨🏿‍🦽",
+    "links": []
+  },
+  "emojis_without_space": {
+    "text": ":cat:hello:dog::rabbit:",
+    "links": []
+  },
+  "emojis_newline": {
+    "text": ":cat:\n:dog:",
+    "links": []
+  },
+  "not_emoji": {
+    "text": ":not_an_emoji:",
+    "links": []
+  },
+  "unicode_emoji": {
+    "text": ":poop:",
+    "links": []
+  },
+  "two_unicode_emoji": {
+    "text": ":poop::poop:",
+    "links": []
+  },
+  "two_unicode_emoji_separated_by_text": {
+    "text": ":poop: word :poop:",
+    "links": []
+  },
+  "miscellaneous_symbols_and_pictographs": {
+    "text": "Merry Christmas!!:holiday_tree:",
+    "links": []
+  },
+  "miscellaneous_and_dingbats_emoji": {
+    "text": ":anchor::division:",
+    "links": []
+  },
+  "supplemental_symbols_and_pictographs": {
+    "text": "I am a robot :robot:.",
+    "links": []
+  },
+  "miscellaneous_symbols_and_arrows": {
+    "text": "Black upward arrow :up:",
+    "links": []
+  },
+  "unicode_emoji_without_space": {
+    "text": "Extra:alien:Terrestrial",
+    "links": []
+  },
+  "unicode_emojis_new_line": {
+    "text": ":alien:\n:alien:",
+    "links": []
+  },
+  "emoji_alongside_punctuation": {
+    "text": ":smile:, :smile:; :smile:",
+    "links": []
+  },
+  "new_emoji_test": {
+    "text": ":avocado:, :kiwi:, :selfie:, :gear:, :comet:, :gold:",
+    "links": []
+  },
+  "emoji_pipeline_newline": {
+    "text": "The winner is:\nsmiley:smiley:",
+    "links": []
+  },
+  "emoji_pipeline_emphasis": {
+    "text": "Testing :smiley: :smiley: Testing",
+    "links": []
+  },
+  "emoji_pipeline_link": {
+    "text": "Visit https:smiley://google.com.",
+    "links": []
+  },
+  "skin_tones_are_banned": {
+    "text": ":skin-tone-2: :skin-tone-3:",
+    "links": []
+  },
+  "fried_egg_emoji_nonexistent": {
+    "text": "new :fried_egg: emoji is banned for now.",
+    "links": []
+  },
+  "emojis_with_zwj_are_banned": {
+    "text": "Emojis like :man-girl-girl: which have ZWJ are banned for now.",
+    "links": []
+  },
+  "valid_emoji_preceded_by_invalid_emoji": {
+    "text": "This is :invalidemoji: which should not prevent rendering :smile:",
+    "links": []
+  },
+  "safe_html": {
+    "text": "<h1>stay normal</h1> thanks",
+    "links": []
+  },
+  "safe_html_with_simple_script_tag": {
+    "text": "<script>alert(1)</script>",
+    "links": []
+  },
+  "safe_html_nested_script_tag": {
+    "text": "<<script>script>evil()<</script>/script>",
+    "links": []
+  },
+  "safe_html_nested_script_tag_with_parse_error": {
+    "text": "<<x>script>evil()<</x>/script>",
+    "links": []
+  },
+  "safe_html_messed_up_complexly_nested_script_tags": {
+    "text": "<scr<script></script>ipt type=\"text/javascript\">alert(\"foo\");</<script></script>script<del></del>>",
+    "links": []
+  },
+  "safe_html_unclosed_tag": {
+    "text": "<script src=http://xx.com/xss.js<b>",
+    "links": []
+  },
+  "safe_html_unclosed_tag_and_quotes": {
+    "text": "<script src=\"http://xx.com/xss.js\"<b>",
+    "links": []
+  },
+  "safe_html_in_code": {
+    "text": "<h1>stay normal</h1>\n",
+    "links": []
+  },
+  "ulist_with_inline_code": {
+    "text": "gonna take a break for a bit--all yours if you want to play around too. what I did:\n  • install cmake\n  • git clone zulip desktop\n  • run cmake-gui .. in c:\\zulip\\zulip-desktop\\msvcbuild\n  • hit configure/generate until it generated the msvc project (had to make a fix to some cmake files)\n  • opened vs2013 \n  • tried to build",
+    "links": []
+  },
+  "timestamp_no_timezone": {
+    "text": " ⏱  Mon, Jun 5 2017, 22:30 (UTC) ",
+    "links": []
+  },
+  "timestamp_date_only": {
+    "text": " ⏱  Sun, Dec 31 2017, 0:00 (UTC) ",
+    "links": []
+  },
+  "timestamp_invalid_input": {
+    "text": "<time:<alert(1)>>",
+    "links": []
+  },
+  "timestamp_timezone": {
+    "text": " ⏱  Sun, Dec 31 2017, 0:00 (UTC) ",
+    "links": []
+  },
+  "timestamp_incorrect": {
+    "text": "<time:**hello world**>",
+    "links": []
+  },
+  "timestamp_invalid_timezone": {
+    "text": "<time:1969-12-31T00:00:00+32:00>",
+    "links": []
+  },
+  "timestamp_overflow": {
+    "text": "<time:0001-01-01T01:00:00+02:00>",
+    "links": []
+  },
+  "tex_inline": {
+    "text": "1 \\oplus 0 = 1",
+    "links": []
+  },
+  "tex_complex": {
+    "text": "\\Phi_E = \\oint E \\cdot dA",
+    "links": []
+  },
+  "tex_escaped": {
+    "text": "$$a$$",
+    "links": []
+  },
+  "tex_fenced_math": {
+    "text": "a^2 = b^2 + c^2",
+    "links": []
+  },
+  "tex_fenced_tex": {
+    "text": "\\pi \\textbf{ is not } 3.14\n",
+    "links": []
+  },
+  "tex_fenced_latex": {
+    "text": "\\pi \\textbf{ is not } 3.14\n",
+    "links": []
+  },
+  "tex_money": {
+    "text": "Tickets are $5 to $20 for youth, $10-$30 for adults, so we are hoping to bring in $500 from the event (x \\approx 500\\$)",
+    "links": []
+  },
+  "tex_inline_permissive_spacing": {
+    "text": "    x =  7   ",
+    "links": []
+  },
+  "tex_inline_prohibited_newline": {
+    "text": "$$x=3\ny=4$$",
+    "links": []
+  },
+  "tex_dollar_smiley": {
+    "text": "$$_$$ is a fun money-related smiley!",
+    "links": []
+  },
+  "tex_multiple_dollars": {
+    "text": "We are going to make some $$$ or maybe even $$$$!",
+    "links": []
+  },
+  "tex_non_matching_dollar_count": {
+    "text": "$foo is$$",
+    "links": []
+  },
+  "tex_safe_script_tag": {
+    "text": "<script type='text/javascript'>alert('xss');</script>\n<script type='text/javascript'>alert('xss');</script>",
+    "links": []
+  },
+  "tex_error_safe_script_tag": {
+    "text": "$$\\<script type='text/javascript'>alert('xss');</script>$$\n\\<script type='text/javascript'>alert('xss');</script>",
+    "links": []
+  },
+  "tex_inline_no_markdown_inside": {
+    "text": "\\text{**a**}",
+    "links": []
+  },
+  "tex_display_no_markdown_inside": {
+    "text": "\\text{**a**}",
+    "links": []
+  },
+  "tex_inline_error_no_markdown_inside": {
+    "text": "$$\\error{**a**}$$",
+    "links": []
+  },
+  "tex_display_error_no_markdown_inside": {
+    "text": "\\error{**a**}",
+    "links": []
+  },
+  "auto_renumbered_list_blankline": {
+    "text": "  1. A\n  2. B\n  3. C\n  4. D\nordinary paragraph\n  5. AA\n  6. BB",
+    "links": []
+  },
+  "spoilers_fenced_spoiler": {
+    "text": "\nheader\n\ncontent\n\noutside spoiler",
+    "links": []
+  },
+  "spoilers_empty_header": {
+    "text": "\n\ncontent\n\noutside spoiler",
+    "links": []
+  },
+  "spoilers_script_tags": {
+    "text": "\n<script>alert(1)</script>\n\n<script>alert(1)</script>\n",
+    "links": []
+  },
+  "spoilers_block_quote": {
+    "text": "\n\nheader\n\ncontent\n\noutside spoiler\n\noutside quote",
+    "links": []
+  },
+  "spoilers_with_header_markdown": {
+    "text": "\nHeader [1] :slight_smile:\n\ncontent\n",
+    "links": [
+      "https://example.com"
+    ]
+  },
+  "spoiler_with_inline_image": {
+    "text": "\nheader\n\nContent image.png [1]\n",
+    "links": [
+      "http://example.com/image.png"
+    ]
+  },
+  "embedded_link_inside_Bold": {
+    "text": "Static types in Python",
+    "links": []
+  },
+  "embedded_link_inside_Italic": {
+    "text": "Static types in Python",
+    "links": []
+  },
+  "edge_case_embedded_link_inside_Bold": {
+    "text": "<h1><h1><h2>Static types in Python</h2></h1></h1>",
+    "links": []
+  },
+  "edge_case_embedded_link_inside_Italic": {
+    "text": "<h1><h1><h2>Static types in Python</h2></h1></h1>",
+    "links": []
+  },
+  "telephone_sms_link": {
+    "text": "call me [1] or maybe not [2]",
+    "links": [
+      "tel:+14155551234",
+      "sms:+14155551234"
+    ]
+  },
+  "codeblock_hilite_shebang_feature_no_path_1": {
+    "text": "#!python\nprint(\"Hello World\")\n",
+    "links": []
+  },
+  "codeblock_hilite_shebang_feature_no_path_2": {
+    "text": ":::python\nprint(\"Hello World\")\n",
+    "links": []
+  },
+  "codeblock_hilite_shebang_feature_with_path": {
+    "text": "#!/usr/bin/python\nprint(\"Hello World\")\n",
+    "links": []
+  },
+  "codeblock_hilite_startinline_php": {
+    "text": "  $var = function($var, 'string');\n\nPHP\n  $var = function($var, 'string');\n\nCSS + PHP\n  $var = function($var, 'string');\n\nHTML + PHP\n  $var = function($var, 'string');\n\nJAVASCRIPT + PHP\n  $var = function($var, 'string');\n\nXML + PHP\n  <?php\n  $var = function($var, 'string');\n\nWITH MARKER",
+    "links": []
+  },
+  "normal_quote_message": {
+    "text": "Zoe said [1]:\n\nHow are you?\n\nGreat",
+    "links": [
+      "https://chat.zulip.zulip#narrow/channel/13-social/topic/party/near/103"
+    ]
+  },
+  "user_mention_with_no_message_link": {
+    "text": "Hello Zoe see this [1].",
+    "links": [
+      "https://chat.zulip.zulip#narrow/search/database"
+    ]
+  },
+  "user_mention_with_no_narrow_link": {
+    "text": "Hello Zoe see this [1].",
+    "links": [
+      "https://google.com"
+    ]
+  },
+  "RFC2392 mid links (markdown syntax)": {
+    "text": "message [1]",
+    "links": [
+      "mid:960830.1639@XIson.com"
+    ]
+  },
+  "RFC2392 mid links with part ID (markdown syntax)": {
+    "text": "message [1]",
+    "links": [
+      "mid:960830.1639@XIson.com/partA.960830.1639@XIson.com"
+    ]
+  },
+  "explicit_link_asana_desktop": {
+    "text": "Asana Task [1]",
+    "links": [
+      "asanadesktop://task/123456789"
+    ]
+  }
+}
